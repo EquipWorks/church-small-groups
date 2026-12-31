@@ -12,21 +12,21 @@
 <p align="center">
   <a href="https://demo.church4christ.org/en/sandbox"><b>Live demo</b></a> ·
   <a href="https://github.com/EquipWorks/church4christ">Church4Christ</a> ·
-  <a href="https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/setup.md">Setup guide</a> ·
+  <a href="https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/setup.md">Setup guide</a> ·
   <a href="#中文简介">中文简介</a> ·
   <a href="https://equipworks.org">EquipWorks</a>
 </p>
 
-[![Release](https://img.shields.io/badge/release-v1.9.1-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/releases/tag/v1.9.1)
+[![Release](https://img.shields.io/badge/release-v1.9.2-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/releases/tag/v1.9.2)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-317c67?labelColor=143c35)](LICENSE)
-[![12 languages](https://img.shields.io/badge/languages-12-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/i18n.md)
+[![12 languages](https://img.shields.io/badge/languages-12-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/i18n.md)
 [![Runs on Cloudflare Workers](https://img.shields.io/badge/runs%20on-Cloudflare%20Workers-416889?labelColor=143c35)](https://workers.cloudflare.com/)
 
 **A home for your church's small groups: a public directory, join requests, recurring meetings, and attendance taken from an emailed checklist.**
 
 This repository is the **Small Groups** edition of [Church4Christ](https://github.com/EquipWorks/church4christ), an open-source
 church management system and website. It contains no separate code: the quick start below
-installs Church4Christ v1.9.1 with only the Small Groups features switched on (Fellowships, Groups, People & Households).
+installs Church4Christ v1.9.2 with only the Small Groups features switched on (Fellowships, Groups, People & Households).
 Everything else stays off until you turn it on.
 
 ## What you get
@@ -43,13 +43,13 @@ Everything else stays off until you turn it on.
 
 ## Screenshots
 
-![The public small groups directory](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.1/docs/images/groups/directory.png)
+![The public small groups directory](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.2/docs/images/groups/directory.png)
 
-![Creating groups and assigning group leaders](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.1/docs/images/admin/groups.png)
+![Creating groups and assigning group leaders](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.2/docs/images/admin/groups.png)
 
-![The attendance checklist a group leader fills in after a meeting](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.1/docs/images/groups/member-checklist.png)
+![The attendance checklist a group leader fills in after a meeting](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.2/docs/images/groups/member-checklist.png)
 
-![The fellowship directory](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.1/docs/images/public/fellowships.png)
+![The fellowship directory](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.2/docs/images/public/fellowships.png)
 
 ## Try the live demo
 
@@ -61,7 +61,7 @@ You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 26.14.0 
 These commands work in macOS and Linux terminals and in Windows PowerShell.
 
 ```bash
-git clone --depth 1 --branch v1.9.1 https://github.com/EquipWorks/church4christ.git my-church
+git clone --depth 1 --branch v1.9.2 https://github.com/EquipWorks/church4christ.git my-church
 cd my-church
 npm ci
 npm run onboard -- --preset small-groups
@@ -93,13 +93,13 @@ computer, sign-in links print to the terminal instead of being emailed.
 This is the complete Church4Christ codebase with a focused starting point. When you are
 ready, an administrator can turn on more features (sermons, events, volunteers, groups,
 check-in, and more) in **Settings → Modules**, without reinstalling. Upgrades follow the
-main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/upgrade.md).
+main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/upgrade.md).
 
 ## Learn more
 
-- [Small groups](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/features/groups.md)
-- [People & households](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/features/people-households.md)
-- [Putting it online with Cloudflare](https://github.com/EquipWorks/church4christ/blob/v1.9.1/docs/setup.md)
+- [Small groups](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/features/groups.md)
+- [People & households](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/features/people-households.md)
+- [Putting it online with Cloudflare](https://github.com/EquipWorks/church4christ/blob/v1.9.2/docs/setup.md)
 
 ## 中文简介
 
@@ -116,7 +116,7 @@ main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/bl
 - 附带团契目录；支持 12 种界面语言。
 
 本仓库是 [Church4Christ](https://github.com/EquipWorks/church4christ) 的单一功能版本，不包含另外的代码。按上面的快速开始安装后，
-得到的是完整的 Church4Christ v1.9.1，只预先开启了这一组功能；以后可以在「设置 → 模块」里开启更多功能。
+得到的是完整的 Church4Christ v1.9.2，只预先开启了这一组功能；以后可以在「设置 → 模块」里开启更多功能。
 
 Church4Christ 是 [EquipWorks](https://equipworks.org/cn) 的项目。EquipWorks 是一个以 AI 为原生开发方式的基督教技术事工，目前仍处于组织筹建阶段。
 
