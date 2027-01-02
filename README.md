@@ -12,21 +12,21 @@
 <p align="center">
   <a href="https://demo.church4christ.org/en/sandbox"><b>Live demo</b></a> ·
   <a href="https://github.com/EquipWorks/church4christ">Church4Christ</a> ·
-  <a href="https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/setup.md">Setup guide</a> ·
+  <a href="https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/setup.md">Setup guide</a> ·
   <a href="#中文简介">中文简介</a> ·
   <a href="https://equipworks.org">EquipWorks</a>
 </p>
 
-[![Release](https://img.shields.io/badge/release-v1.9.3-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/releases/tag/v1.9.3)
+[![Release](https://img.shields.io/badge/release-v1.9.4-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/releases/tag/v1.9.4)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-317c67?labelColor=143c35)](LICENSE)
-[![12 languages](https://img.shields.io/badge/languages-12-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/i18n.md)
+[![13 languages](https://img.shields.io/badge/languages-13-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/i18n.md)
 [![Runs on Cloudflare Workers](https://img.shields.io/badge/runs%20on-Cloudflare%20Workers-416889?labelColor=143c35)](https://workers.cloudflare.com/)
 
 **A home for your church's small groups: a public directory, join requests, recurring meetings, and attendance taken from an emailed checklist.**
 
 This repository is the **Small Groups** edition of [Church4Christ](https://github.com/EquipWorks/church4christ), an open-source
 church management system and website. It contains no separate code: the quick start below
-installs Church4Christ v1.9.3 with only the Small Groups features switched on (Fellowships, Groups, People & Households).
+installs Church4Christ v1.9.4 with only the Small Groups features switched on (Fellowships, Groups, People & Households).
 Everything else stays off until you turn it on.
 
 ## What you get
@@ -39,17 +39,17 @@ Everything else stays off until you turn it on.
 - **Attendance without homework.** After a tracked meeting, leaders get an email link to a simple checklist; tick who came and save.
 - **Involvement history.** Each person's profile shows their groups and attendance.
 - **A fellowship directory** for larger fellowships alongside small groups. Its entries are Markdown files in the project, not edited in the admin area.
-- **12 interface languages** throughout, including English and Chinese.
+- **13 interface languages** throughout, including English and Chinese.
 
 ## Screenshots
 
-![The public small groups directory](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.3/docs/images/groups/directory.png)
+![The public small groups directory](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.4/docs/images/groups/directory.png)
 
-![Creating groups and assigning group leaders](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.3/docs/images/admin/groups.png)
+![Creating groups and assigning group leaders](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.4/docs/images/admin/groups.png)
 
-![The attendance checklist a group leader fills in after a meeting](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.3/docs/images/groups/member-checklist.png)
+![The attendance checklist a group leader fills in after a meeting](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.4/docs/images/groups/member-checklist.png)
 
-![The fellowship directory](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.3/docs/images/public/fellowships.png)
+![The fellowship directory](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.4/docs/images/public/fellowships.png)
 
 ## Try the live demo
 
@@ -61,7 +61,7 @@ You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 26.14.0 
 These commands work in macOS and Linux terminals and in Windows PowerShell.
 
 ```bash
-git clone --depth 1 --branch v1.9.3 https://github.com/EquipWorks/church4christ.git my-church
+git clone --depth 1 --branch v1.9.4 https://github.com/EquipWorks/church4christ.git my-church
 cd my-church
 npm ci
 npm run onboard -- --preset small-groups
@@ -95,13 +95,13 @@ that line, restart, and request a link: it prints to the terminal instead of bei
 This is the complete Church4Christ codebase with a focused starting point. When you are
 ready, an administrator can turn on more features (sermons, events, volunteers, groups,
 check-in, and more) in **Settings → Modules**, without reinstalling. Upgrades follow the
-main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/upgrade.md).
+main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/upgrade.md).
 
 ## Learn more
 
-- [Small groups](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/features/groups.md)
-- [People & households](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/features/people-households.md)
-- [Putting it online with Cloudflare](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/setup.md)
+- [Small groups](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/features/groups.md)
+- [People & households](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/features/people-households.md)
+- [Putting it online with Cloudflare](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/setup.md)
 
 ## 中文简介
 
@@ -117,7 +117,7 @@ main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/bl
 - 开启点名的聚会结束后，组长会收到点名清单的邮件链接，勾选到场的人并保存即可。
 - 每个人的档案会显示参加过的小组和出席记录。
 - 附带团契目录，适合较大的团契；内容是项目里的 Markdown 文件，不在后台编辑。
-- 支持 12 种界面语言（含中英文）。
+- 支持 13 种界面语言（含中英文）。
 
 #### 使用前请了解
 
@@ -125,7 +125,7 @@ main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/bl
 - 点名邮件需要邮件服务商，并按时间表发送，只有已部署的网站才会寄出。在自己的电脑上，已登录的组长可以从小组的管理页面打开同一份清单。新账户的验证码不会显示在终端里，请在已部署的网站上测试注册。
 
 本仓库是 [Church4Christ](https://github.com/EquipWorks/church4christ) 的单一功能版本，不包含另外的代码。按上面的快速开始安装后，
-得到的是完整的 Church4Christ v1.9.3，只预先开启了这一组功能；以后可以在「设置 → 功能模块」里开启更多功能。
+得到的是完整的 Church4Christ v1.9.4，只预先开启了这一组功能；以后可以在「设置 → 功能模块」里开启更多功能。
 
 在自己的电脑上运行 `npm run dev` 时，网站会自动以首位管理员的身份登录，因为安装程序已把该邮箱写入 `.dev.vars` 的 `AUTH_DEV_BYPASS_EMAIL`。
 要测试真正的登录，请删除这一行、重新启动并申请登录链接；链接会显示在终端里，不会寄出邮件。
